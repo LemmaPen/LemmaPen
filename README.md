@@ -22,7 +22,7 @@ Writing long mathematical papers often forces an awkward choice between slow clo
 
 **LemmaPen** brings everything together in one fast, minimalist desktop workspace:
 
-- **Annotate PDF →AI Edit**: Draw a box around any equation, theorem, or paragraph directly on the PDF and let AI revise the corresponding LaTeX source—either auto-applied with backup snapshots or reviewed line-by-line via Diff proposals.
+- **Annotate PDF → AI Edit**: Draw a box around any equation, theorem, or paragraph directly on the PDF and let AI revise the corresponding LaTeX source—either auto-applied with backup snapshots or reviewed line-by-line via Diff proposals.
 - **Real-Time LaTeX Collaboration**: Start a private, end-to-end encrypted collaboration room and share a link with co-authors or advisors to edit LaTeX and review annotations together in real time.
 - **Fast Local Compilation (Zero Timeouts)**: Compile 100-page papers, complex TikZ figures, and large bibliographies locally on your machine in seconds—never hit cloud compile timeouts.
 - **Bring Your Own AI & Writing Style**: Connect your existing Claude, Codex, Gemini subscriptions or API keys directly with zero markup, and save personal mathematical writing guidelines shared across all models.
