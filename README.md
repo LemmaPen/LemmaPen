@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="./icon.png" width="96" height="96" alt="LemmaPen" />
 </p>
 
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://lemmapen.com/"><b>Official Website &amp; Download (lemmapen.com)</b></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/LemmaPen/lemmapen/releases/latest"><b>Latest Release (v2.0.0)</b></a>
+  <a href="https://github.com/LemmaPen/LemmaPen/releases/latest"><b>Latest Release (v2.0.0)</b></a>
 </p>
 
 ---
@@ -24,30 +24,22 @@ Writing long mathematical papers often forces an awkward choice between slow clo
 
 **LemmaPen** brings everything together in one fast, minimalist desktop workspace:
 
-- **Annotate PDF → AI Edit**: Draw a box around any equation, theorem, or paragraph directly on the PDF and let AI revise the corresponding LaTeX source—either auto-applied with backup snapshots or reviewed line-by-line via Diff proposals.
+- **Annotate PDF 鈫?AI Edit**: Draw a box around any equation, theorem, or paragraph directly on the PDF and let AI revise the corresponding LaTeX source鈥攅ither auto-applied with backup snapshots or reviewed line-by-line via Diff proposals.
 - **Real-Time LaTeX Collaboration**: Start a private, end-to-end encrypted collaboration room and share a link with co-authors or advisors to edit LaTeX and review annotations together in real time.
-- **Fast Local Compilation (Zero Timeouts)**: Compile 100-page papers, complex TikZ figures, and large bibliographies locally on your machine in seconds—never hit cloud compile timeouts.
+- **Fast Local Compilation (Zero Timeouts)**: Compile 100-page papers, complex TikZ figures, and large bibliographies locally on your machine in seconds鈥攏ever hit cloud compile timeouts.
 - **Bring Your Own AI & Writing Style**: Connect your existing Claude, Codex, Gemini subscriptions or API keys directly with zero markup, and save personal mathematical writing guidelines shared across all models.
 - **Math-First Reading**: Hover over theorem, lemma, and equation references in any PDF to preview targets inline without losing your place.
 
 ### Download (Windows 10 / 11, 64-bit)
-- Download from **[https://lemmapen.com/](https://lemmapen.com/)** or the [Releases](https://github.com/LemmaPen/lemmapen/releases/latest) tab (`LemmaPen-2.0.0-win-x64.zip`, ~8.1 MB portable—unzip and run `LemmaPen.exe`).
+- Download from **[https://lemmapen.com/](https://lemmapen.com/)** or the [Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) tab (`LemmaPen-2.0.0-win-x64.zip`, ~8.1 MB portable鈥攗nzip and run `LemmaPen.exe`).
 
 ---
 
-## 简体中文
+## 绠€浣撲腑鏂?
+### 鏍稿績鍔熻兘
+**LemmaPen** 鏄竴娆句笓涓烘暟瀛︿笌绉戠爺璁烘枃鍐欎綔鎵撻€犵殑杞婚噺妗岄潰宸ヤ綔鍙帮細
 
-### 核心功能
-**LemmaPen** 是一款专为数学与科研论文写作打造的轻量桌面工作台：
-
-- **PDF 框选批注 → AI 精准改 LaTeX**：直接在 PDF 上框选任意公式或段落写批注，AI 自动定位对应 LaTeX 源码精准修改并重编译；也支持先审核红绿 Diff 提案再应用。
-- **多人实时 LaTeX 协作**：一键创建私密协作房间并分享链接，与导师或合作者实时共同编辑文稿与批注，内容全程端到端加密。
-- **本地极速编译，告别超时**：直接调用本机 TeX 环境秒级编译长论文与复杂公式，彻底告别云端编辑器几十秒就 Compile Timeout 的烦恼。
-- **零抽成接入自有 AI 订阅**：直接复用你已订阅的 Claude、Codex、Gemini 或自有 API Key，还可建立个人数学写作规范并自动同步给所有 AI。
-- **数学优先的阅读体验**：鼠标悬停引用链接即可浮窗预览定理与公式，支持暗色极简与浅色纸感双主题。
-
-### 下载体验（Windows 10 / 11，64 位）
-- 前往官网 **[https://lemmapen.com/](https://lemmapen.com/)** 或右侧 [Releases](https://github.com/LemmaPen/lemmapen/releases/latest) 下载 `LemmaPen-2.0.0-win-x64.zip`（仅 8.1 MB 绿色便携版，解压双击 `LemmaPen.exe` 即用）。
-
-### 反馈与建议
-欢迎在 [Issues](https://github.com/LemmaPen/lemmapen/issues) 提交使用反馈、功能建议或 Bug 报告！
+- **PDF 妗嗛€夋壒娉?鈫?AI 绮惧噯鏀?LaTeX**锛氱洿鎺ュ湪 PDF 涓婃閫変换鎰忓叕寮忔垨娈佃惤鍐欐壒娉紝AI 鑷姩瀹氫綅瀵瑰簲 LaTeX 婧愮爜绮惧噯淇敼骞堕噸缂栬瘧锛涗篃鏀寔鍏堝鏍哥孩缁?Diff 鎻愭鍐嶅簲鐢ㄣ€?- **澶氫汉瀹炴椂 LaTeX 鍗忎綔**锛氫竴閿垱寤虹瀵嗗崗浣滄埧闂村苟鍒嗕韩閾炬帴锛屼笌瀵煎笀鎴栧悎浣滆€呭疄鏃跺叡鍚岀紪杈戞枃绋夸笌鎵规敞锛屽唴瀹瑰叏绋嬬鍒扮鍔犲瘑銆?- **鏈湴鏋侀€熺紪璇戯紝鍛婂埆瓒呮椂**锛氱洿鎺ヨ皟鐢ㄦ湰鏈?TeX 鐜绉掔骇缂栬瘧闀胯鏂囦笌澶嶆潅鍏紡锛屽交搴曞憡鍒簯绔紪杈戝櫒鍑犲崄绉掑氨 Compile Timeout 鐨勭儲鎭笺€?- **闆舵娊鎴愭帴鍏ヨ嚜鏈?AI 璁㈤槄**锛氱洿鎺ュ鐢ㄤ綘宸茶闃呯殑 Claude銆丆odex銆丟emini 鎴栬嚜鏈?API Key锛岃繕鍙缓绔嬩釜浜烘暟瀛﹀啓浣滆鑼冨苟鑷姩鍚屾缁欐墍鏈?AI銆?- **鏁板浼樺厛鐨勯槄璇讳綋楠?*锛氶紶鏍囨偓鍋滃紩鐢ㄩ摼鎺ュ嵆鍙诞绐楅瑙堝畾鐞嗕笌鍏紡锛屾敮鎸佹殫鑹叉瀬绠€涓庢祬鑹茬焊鎰熷弻涓婚銆?
+### 涓嬭浇浣撻獙锛圵indows 10 / 11锛?4 浣嶏級
+- 鍓嶅線瀹樼綉 **[https://lemmapen.com/](https://lemmapen.com/)** 鎴栧彸渚?[Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) 涓嬭浇 `LemmaPen-2.0.0-win-x64.zip`锛堜粎 8.1 MB 缁胯壊渚挎惡鐗堬紝瑙ｅ帇鍙屽嚮 `LemmaPen.exe` 鍗崇敤锛夈€?
+### 鍙嶉涓庡缓璁?娆㈣繋鍦?[Issues](https://github.com/LemmaPen/LemmaPen/issues) 鎻愪氦浣跨敤鍙嶉銆佸姛鑳藉缓璁垨 Bug 鎶ュ憡锛?
