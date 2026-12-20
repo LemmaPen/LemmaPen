@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://lemmapen.com/"><b>Official Website &amp; Download (lemmapen.com)</b></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/LemmaPen/LemmaPen/releases/latest"><b>Latest Release (v2.0.7)</b></a>
+  <a href="https://github.com/LemmaPen/LemmaPen/releases/latest"><b>Latest Release (v2.0.10)</b></a>
 </p>
 
 ---
@@ -31,8 +31,8 @@ Writing long mathematical papers often forces an awkward choice between slow clo
 - **Math-First Reading**: Hover over theorem, lemma, and equation references in any PDF to preview targets inline without losing your place.
 
 ### Download
-- **Windows** (10 / 11, 64-bit): download the installer from **[https://lemmapen.com/](https://lemmapen.com/)** or the [Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) tab (`LemmaPen-2.0.7-win-x64-setup.exe`, ~4.8 MB, no admin rights needed). A portable `LemmaPen-2.0.7-win-x64.zip` is there too.
-- **macOS** (Apple Silicon and Intel): download [LemmaPen-2.0.7-mac-universal.dmg](https://dl.lemmapen.com/LemmaPen-2.0.7-mac-universal.dmg), ~12.7 MB.
+- **Windows** (10 / 11, 64-bit): download the installer from **[https://lemmapen.com/](https://lemmapen.com/)** or the [Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) tab (`LemmaPen-2.0.10-win-x64-setup.exe`, ~4.8 MB, no admin rights needed). A portable `LemmaPen-2.0.10-win-x64.zip` is there too.
+- **macOS** (Apple Silicon and Intel): download [LemmaPen-2.0.10-mac-universal.dmg](https://dl.lemmapen.com/LemmaPen-2.0.10-mac-universal.dmg), ~12.6 MB.
 
 ---
 
@@ -48,8 +48,8 @@ Writing long mathematical papers often forces an awkward choice between slow clo
 - **数学优先的阅读体验**：鼠标悬停引用链接即可浮窗预览定理与公式，支持暗色极简与浅色纸感双主题。
 
 ### 下载体验
-- **Windows**（10 / 11，64 位）：前往官网 **[https://lemmapen.com/](https://lemmapen.com/)** 或右侧 [Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) 下载安装包 `LemmaPen-2.0.7-win-x64-setup.exe`（约 4.8 MB，不需要管理员权限），也有免安装的 `LemmaPen-2.0.7-win-x64.zip`。
-- **macOS**（Apple 芯片和 Intel 通用）：下载 [LemmaPen-2.0.7-mac-universal.dmg](https://dl.lemmapen.com/LemmaPen-2.0.7-mac-universal.dmg)，约 12.7 MB。
+- **Windows**（10 / 11，64 位）：前往官网 **[https://lemmapen.com/](https://lemmapen.com/)** 或右侧 [Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) 下载安装包 `LemmaPen-2.0.10-win-x64-setup.exe`（约 4.8 MB，不需要管理员权限），也有免安装的 `LemmaPen-2.0.10-win-x64.zip`。
+- **macOS**（Apple 芯片和 Intel 通用）：下载 [LemmaPen-2.0.10-mac-universal.dmg](https://dl.lemmapen.com/LemmaPen-2.0.10-mac-universal.dmg)，约 12.6 MB。
 
 ### 反馈与建议
 欢迎在 [Issues](https://github.com/LemmaPen/LemmaPen/issues) 提交使用反馈、功能建议或 Bug 报告！
