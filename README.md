@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://lemmapen.com/"><b>Official Website &amp; Download (lemmapen.com)</b></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/LemmaPen/LemmaPen/releases/latest"><b>Latest Release (v2.1.0)</b></a>
+  <a href="https://github.com/LemmaPen/LemmaPen/releases/latest"><b>Latest Release (v2.2.0)</b></a>
 </p>
 
 ---
@@ -22,12 +22,17 @@ Writing long mathematical papers often forces an awkward choice between slow clo
 
 **LemmaPen** brings everything together in one fast, minimalist desktop workspace:
 
-- **Annotate PDF → AI Edit**: Draw a box around any equation, theorem, or paragraph directly on the PDF and let AI revise the corresponding LaTeX source—either auto-applied with backup snapshots or reviewed line-by-line via Diff proposals.
-- **Real-Time LaTeX Collaboration**: Start a private, end-to-end encrypted collaboration room and share a link with co-authors or advisors to edit LaTeX and review annotations together in real time. Invite people inside the app, choose who can edit or only view, and talk in the shared room chat.
-- **Fast Local Compilation (Zero Timeouts)**: Compile 100-page papers, complex TikZ figures, and large bibliographies locally on your machine in seconds—never hit cloud compile timeouts. No TeX installed yet? LemmaPen detects your existing TeX Live or MiKTeX automatically, or sets up TinyTeX in one click (no admin rights needed).
-- **Bring Your Own AI & Writing Style**: Connect your existing Claude, Codex, Gemini subscriptions or API keys directly with zero markup, and save personal mathematical writing guidelines shared across all models.
-- **Math-First Reading**: Hover over theorem, lemma, and equation references in any PDF to preview targets inline without losing your place.
+- **Box PDF Equations → AI Explain & LaTeX Edit**: Draw a box around any equation, theorem, or diagram on the PDF. Ask AI to explain derivations step by step—or revise the exact LaTeX source line with backup snapshots and Diff proposals.
+- **Bind AI Answers & Export Math Q&A Appendix PDF**: Attach AI explanations directly onto PDF annotations, inspect them inline on the page, and save `*_annotated.pdf` with a clickable bidirectional **Reading Notes & AI Q&A** appendix.
+- **Visual Live Math & Inline AI Writing Chunks**: Render equations in place inside your `.tex` editor (click any formula to edit code), insert inline AI proof/derivation blocks (`Ctrl+I`), and enable pause-triggered auto-compile.
+- **Multimodal AI & End-to-End Encrypted Collaboration**: Paste or drag whiteboard photos and screenshots into Personal AI Chat or shared Room Chat, and co-edit manuscripts in real time with co-authors.
+- **Fast Local Compilation & Eye-Comfort Reading**: Compile 100-page papers locally with zero timeouts (one-click TinyTeX setup if needed), hover references for inline theorem previews, and read comfortably with warm paper, sage, dark invert, font-ink boost, and margin auto-crop.
 
-### Download
-- **Windows** (10 / 11, 64-bit): download the installer from **[https://lemmapen.com/](https://lemmapen.com/)** or the [Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) tab (`LemmaPen-2.1.0-win-x64-setup.exe`, ~6.3 MB, no admin rights needed). A portable `LemmaPen-2.1.0-win-x64.zip` is there too.
-- **macOS** (Apple Silicon and Intel): download [LemmaPen-2.1.0-mac-universal.dmg](https://dl.lemmapen.com/LemmaPen-2.1.0-mac-universal.dmg), ~15.7 MB.
+### Download Desktop App
+- **Windows** (10 / 11, 64-bit): **[LemmaPen-2.2.0-win-x64-setup.exe](https://dl.lemmapen.com/LemmaPen-2.2.0-win-x64-setup.exe)** (~6.4 MB, no admin rights needed) or portable [LemmaPen-2.2.0-win-x64.zip](https://dl.lemmapen.com/LemmaPen-2.2.0-win-x64.zip).
+- **macOS** (Apple Silicon & Intel Universal): download from **[lemmapen.com](https://lemmapen.com/)** or the [Releases](https://github.com/LemmaPen/LemmaPen/releases/latest) tab.
+
+### Official Editor & Reference Connectors
+- **VS Code, Cursor & Windsurf**: `lemmapen-vscode-2.2.0.vsix` — open any `.pdf` / `.tex` / workspace in LemmaPen and connect the LemmaPen MCP bridge in 1 click.
+- **Zotero (Zotero 6, 7 & 8)**: `lemmapen-zotero-2.2.0.xpi` — right-click any paper in Zotero to open its PDF in LemmaPen for hover previews and equation box-to-AI.
+- **Claude Code, Google Antigravity & MCP Clients**: `lemmapen-mcp-plugin-2.2.0.zip` — universal MCP server & workflow skill connecting external AI agents to LemmaPen annotations and local LaTeX compilation.
